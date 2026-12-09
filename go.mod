@@ -1,6 +1,6 @@
 module github.com/boschrexroth/node-packager
 
-go 1.27.3
+go 1.27.5
 
 require (
 	github.com/schollz/progressbar/v3 v3.19.1
