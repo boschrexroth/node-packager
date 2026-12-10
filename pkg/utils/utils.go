@@ -16,10 +16,10 @@ import (
 
 const (
 	// DefaultFilePermissionDirectories is the default permisson for directories.
-	DefaultFilePermissionDirectories = 0755
+	DefaultFilePermissionDirectories = 0750
 
 	// DefaultFilePermissionsFiles are the default file permission for files.
-	DefaultFilePermissionsFiles = 0644
+	DefaultFilePermissionsFiles = 0600
 )
 
 // Printfln prints a formated error, prefixed and postfixed by a new line.
